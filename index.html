@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fresh Veggies - Vegetable Shop</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand" href="#"><img src="https://html.design/demo/picked/images/logo.png"
+          alt="Fresh Veggies Logo" class="logo"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#shop">SHOP</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#vegetables">VEGETABLES</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#about">ABOUT</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">CONTACT US</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Carousel -->
+  <section id="home" class="hero-section">
+    <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+          aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+          aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+          aria-label="Slide 3"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="container">
+            <div class="row align-items-center">
+              <div class="col-lg-6 col-md-12 order-lg-1 order-2">
+                <div class="hero-content">
+                  <h1><span class="highlight">Vegetables</span> Shop</h1>
+                  <p>It is a long established fact that a reader will be distracted by the readable content of a page
+                    when looking at its layout. The point of using Lorem</p>
+                  <div class="hero-buttons">
+                    <a href="#vegetables" class="btn btn-primary me-3">Buy Now</a>
+                    <a href="#about" class="btn btn-outline-primary">Read More</a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-6 col-md-12 order-lg-2 order-1">
+                <div class="hero-image">
+                  <img src="https://html.design/demo/picked/images/img-1.png" class="img-fluid" alt="Fresh Vegetables">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="container">
+            <div class="row align-items-center">
+              <div class="col-lg-6 col-md-12 order-lg-1 order-2">
+                <div class="hero-content">
+                  <h1><span class="highlight">Fresh</span> & Organic</h1>
+                  <p>We deliver the freshest organic vegetables directly from local farms to your doorstep. Quality and
+                    freshness guaranteed!</p>
+                  <div class="hero-buttons">
+                    <a href="#vegetables" class="btn btn-primary me-3">Shop Now</a>
+                    <a href="#about" class="btn btn-outline-primary">Learn More</a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-6 col-md-12 order-lg-2 order-1">
+                <div class="hero-image">
+                  <img src="https://html.design/demo/picked/images/img-1.png" class="img-fluid"
+                    alt="Organic Vegetables">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="container">
+            <div class="row align-items-center">
+              <div class="col-lg-6 col-md-12 order-lg-1 order-2">
+                <div class="hero-content">
+                  <h1><span class="highlight">Healthy</span> Living</h1>
+                  <p>Eating fresh vegetables is key to a healthy lifestyle. Discover our wide selection of seasonal
+                    produce and special offers.</p>
+                  <div class="hero-buttons">
+                    <a href="#vegetables" class="btn btn-primary me-3">Buy Now</a>
+                    <a href="#about" class="btn btn-outline-primary">Read More</a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-6 col-md-12 order-lg-2 order-1">
+                <div class="hero-image">
+                  <img src="https://html.design/demo/picked/images/img-1.png" class="img-fluid"
+                    alt="Healthy Vegetables">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+        data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+        data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- About Section  -->
+  <section id="about" class="about-section py-5">
+    <div class="container">
+      <div class="row">
+        <!-- Image  -->
+
+
+        <div class="col-12">
+          <div class="about-content">
+            <div class="section-header text-center mb-4">
+              <img src="https://html.design/demo/picked/images/img-2.png" alt="Section Icon" class="section-icon">
+              <h2>About Our Shop</h2>
+            </div>
+
+            <!-- Content  -->
+            <div class="col-12 mb-4">
+              <div class="about-image text-center">
+                <img src="https://html.design/demo/picked/images/img-3.png" class="img-fluid" alt="About Our Shop">
+              </div>
+            </div>
+
+            <div class="text-content text-center mx-auto" style="max-width: 800px;">
+              <p>
+                We are committed to providing the freshest vegetables sourced directly from local farmers. Our mission
+                is to promote healthy eating by making quality produce accessible to everyone.
+              </p>
+
+              <a href="#about" class="btn btn-primary mt-3">Read More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- Vegetables Section -->
+  <section id="vegetables" class="vegetables-section py-5 bg-light">
+    <div class="container">
+      <div class="section-header text-center mb-5">
+        <img src="https://html.design/demo/picked/images/img-2.png" alt="Section Icon" class="section-icon">
+        <h2>Our Vegetables</h2>
+        <p class="subtitle">Reader will be distracted by the readable content of a</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Product 1 -->
+        <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6">
+          <div class="product-card text-center">
+            <div class="product-image">
+              <img src="https://html.design/demo/picked/images/img-4.png" alt="Tomato" class="img-fluid">
+            </div>
+            <h3>Tomato</h3>
+            <p class="price">$10 <span>1kg</span></p>
+            <p class="desc">adipiscing elit, sed do eiusmod tempor</p>
+            <button class="btn btn-product">Buy Now</button>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6">
+          <div class="product-card text-center">
+            <div class="product-image">
+              <img src="https://html.design/demo/picked/images/img-5.png" alt="Cabbage" class="img-fluid">
+            </div>
+            <h3>Cabbage</h3>
+            <p class="price">$10 <span>1kg</span></p>
+            <p class="desc">adipiscing elit, sed do eiusmod tempor</p>
+            <button class="btn btn-product">Buy Now</button>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6">
+          <div class="product-card text-center">
+            <div class="product-image">
+              <img src="https://html.design/demo/picked/images/img-6.png" alt="Eggplant" class="img-fluid">
+            </div>
+            <h3>Eggplant</h3>
+            <p class="price">$10 <span>1kg</span></p>
+            <p class="desc">adipiscing elit, sed do eiusmod tempor</p>
+            <button class="btn btn-product">Buy Now</button>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6">
+          <div class="product-card text-center">
+            <div class="product-image">
+              <img src="https://html.design/demo/picked/images/img-7.png" alt="Lady-finger" class="img-fluid">
+            </div>
+            <h3>Lady-finger</h3>
+            <p class="price">$10 <span>1kg</span></p>
+            <p class="desc">adipiscing elit, sed do eiusmod tempor</p>
+            <button class="btn btn-product">Buy Now</button>
+          </div>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6">
+          <div class="product-card text-center">
+            <div class="product-image">
+              <img src="https://html.design/demo/picked/images/img-8.png" alt="Bottle-Gourd" class="img-fluid">
+            </div>
+            <h3>Bottle-Gourd</h3>
+            <p class="price">$10 <span>1kg</span></p>
+            <p class="desc">adipiscing elit, sed do eiusmod tempor</p>
+            <button class="btn btn-product">Buy Now</button>
+          </div>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6">
+          <div class="product-card text-center">
+            <div class="product-image">
+              <img src="https://html.design/demo/picked/images/img-9.png" alt="Potato" class="img-fluid">
+            </div>
+            <h3>Potato</h3>
+            <p class="price">$10 <span>1kg</span></p>
+            <p class="desc">adipiscing elit, sed do eiusmod tempor</p>
+            <button class="btn btn-product">Buy Now</button>
+          </div>
+        </div>
+
+        <!-- Product 7 -->
+        <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6">
+          <div class="product-card text-center">
+            <div class="product-image">
+              <img src="https://html.design/demo/picked/images/img-10.png" alt="Capsicum" class="img-fluid">
+            </div>
+            <h3>Capsicum</h3>
+            <p class="price">$10 <span>1kg</span></p>
+            <p class="desc">adipiscing elit, sed do eiusmod tempor</p>
+            <button class="btn btn-product">Buy Now</button>
+          </div>
+        </div>
+
+        <!-- Product 8 -->
+        <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6">
+          <div class="product-card text-center">
+            <div class="product-image">
+              <img src="https://html.design/demo/picked/images/img-11.png" alt="Pumpkin-Patch" class="img-fluid">
+            </div>
+            <h3>Pumpkin-Patch</h3>
+            <p class="price">$10 <span>1kg</span></p>
+            <p class="desc">adipiscing elit, sed do eiusmod tempor</p>
+            <button class="btn btn-product">Buy Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-5">
+        <button class="btn btn-primary btn-lg">View All Products</button>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- Why Choose Us  -->
+  <section id="shop" class="why-choose-section py-5">
+    <div class="container">
+      <div class="section-header text-center mb-5">
+        <img src="https://html.design/demo/picked/images/img-2.png" alt="Section Icon" class="section-icon">
+        <h2>Why Choose Us</h2>
+      </div>
+
+      <div class="row">
+        <!-- Image - Always on Top -->
+        <div class="col-12 mb-5">
+          <div class="why-choose-image text-center">
+            <img src="https://html.design/demo/picked/images/img-14.png" class="img-fluid" alt="Why Choose Us"
+              style="max-height: 400px;">
+          </div>
+        </div>
+
+        <!-- Content - Always Below Image -->
+        <div class="col-12">
+          <div class="why-choose-content text-center mx-auto" style="max-width: 800px;">
+            <p class="lead">
+              Consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad
+              minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+            </p>
+
+            <div class="benefits mt-5 row justify-content-center">
+              <div class="col-lg-4 col-md-6 mb-4">
+                <div class="benefit-item">
+                  <div class="benefit-icon mx-auto mb-3">
+                    <i class="fas fa-leaf text-primary fa-2x"></i>
+                  </div>
+                  <div class="benefit-text">
+                    <h5>100% Organic</h5>
+                    <p class="mb-0">Fresh from local farms without harmful chemicals</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-lg-4 col-md-6 mb-4">
+                <div class="benefit-item">
+                  <div class="benefit-icon mx-auto mb-3">
+                    <i class="fas fa-shipping-fast text-primary fa-2x"></i>
+                  </div>
+                  <div class="benefit-text">
+                    <h5>Fast Delivery</h5>
+                    <p class="mb-0">Same day delivery for orders placed before 2 PM</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-lg-4 col-md-6 mb-4">
+                <div class="benefit-item">
+                  <div class="benefit-icon mx-auto mb-3">
+                    <i class="fas fa-award text-primary fa-2x"></i>
+                  </div>
+                  <div class="benefit-text">
+                    <h5>Quality Guarantee</h5>
+                    <p class="mb-0">We guarantee the freshness and quality of all products</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <a href="#about" class="btn btn-primary mt-4">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+
+
+
+  <!-- Testimonials -->
+  <section class="testimonial-section py-5 bg-light">
+    <div class="container">
+      <div class="section-header text-center mb-5">
+        <img src="https://html.design/demo/picked/images/img-2.png" alt="Section Icon" class="section-icon">
+        <h2>Testimonial</h2>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-8 col-md-10">
+          <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <div class="testimonial-card text-center p-4">
+                  <img src="https://html.design/demo/picked/images/client-img.png" alt="Customer"
+                    class="testimonial-img mb-3">
+                  <h4>Magna</h4>
+                  <p class="text-muted mb-3">Consectetur adipiscing</p>
+                  <p class="testimonial-text">
+                    "Magna Consectetur adipiscing Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmo
+                    tempo incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrudLorem ipsum"
+                  </p>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <div class="testimonial-card text-center p-4">
+                  <img src="https://html.design/demo/picked/images/client-img.png" alt="Customer"
+                    class="testimonial-img mb-3">
+                  <h4>John Doe</h4>
+                  <p class="text-muted mb-3">Regular Customer</p>
+                  <p class="testimonial-text">
+                    "I've been buying vegetables from this shop for over a year now. The quality is consistently
+                    excellent and the delivery is always on time. Highly recommended!"
+                  </p>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <div class="testimonial-card text-center p-4">
+                  <img src="https://html.design/demo/picked/images/client-img.png" alt="Customer"
+                    class="testimonial-img mb-3">
+                  <h4>Sarah Smith</h4>
+                  <p class="text-muted mb-3">Health Enthusiast</p>
+                  <p class="testimonial-text">
+                    "As someone who values organic food, I appreciate the quality of vegetables from this shop. They're
+                    always fresh, tasty, and reasonably priced."
+                  </p>
+                </div>
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel"
+              data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel"
+              data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="footer-section py-5 bg-dark text-white">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4 col-md-6 mb-4">
+          <h4 class="mb-4">Fresh Veggies</h4>
+          <p>We provide fresh, organic vegetables directly from local farms to your table. Quality and freshness
+            guaranteed.</p>
+          <div class="social-icons mt-4">
+            <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="text-white"><i class="fab fa-pinterest"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-6 mb-4">
+          <h5 class="mb-4">Quick Links</h5>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="#home" class="text-white text-decoration-none">Home</a></li>
+            <li class="mb-2"><a href="#shop" class="text-white text-decoration-none">Shop</a></li>
+            <li class="mb-2"><a href="#vegetables" class="text-white text-decoration-none">Vegetables</a></li>
+            <li class="mb-2"><a href="#about" class="text-white text-decoration-none">About Us</a></li>
+            <li><a href="#contact" class="text-white text-decoration-none">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6 mb-4">
+          <h5 class="mb-4">Contact Info</h5>
+          <p><i class="fas fa-map-marker-alt me-2"></i> 123 Vegetable Street, Farm City</p>
+          <p><i class="fas fa-phone me-2"></i> +1 234 567 8900</p>
+          <p><i class="fas fa-envelope me-2"></i> navya@freshveggies.com</p>
+        </div>
+        <div class="col-lg-3 col-md-6 mb-4">
+          <h5 class="mb-4">Newsletter</h5>
+          <p>Subscribe to get updates on new products and special offers.</p>
+          <div class="input-group mb-3">
+            <input type="email" class="form-control" placeholder="Your Email" aria-label="Your Email">
+            <button class="btn btn-primary" type="button">Subscribe</button>
+          </div>
+        </div>
+      </div>
+      <hr class="bg-light">
+      <div class="row">
+        <div class="col-md-12 text-center">
+          <p class="mb-0">&copy; 2026 Fresh Veggies. All Rights Reserved.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+    integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+    integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
